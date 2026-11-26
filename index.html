@@ -76,7 +76,6 @@ body.theme-gold{
   --burgundy:#6b1f2a;--burgundy-soft:#8a2a37;--gold:#c9a227;
   --line:#d9d4c8;--muted:#78736a;
 }
-body.theme-gold .universe{background:#050507}
 
 body.theme-royal{
   --ink:#4a1a2c;--paper:#fbf5f7;--paper-2:#f3e6ec;
@@ -1200,6 +1199,75 @@ body.theme-crimson .cat-pill.active{background:#8f1d24;border-color:#8f1d24}
   .product-card.featured{grid-column:auto}
   .product-media{aspect-ratio:4/5}
 }
+
+/* RUNWAY EXPERIENCE — editorial 3D carousel */
+runway-section.rw{display:block;background:#fff;color:#151413;font-family:Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;--rw-line:#c8c8c8;--rw-muted:#66625c}
+.rw__grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:min(780px,calc(100svh - 88px));border-bottom:1px solid var(--rw-line)}
+.rw__left{position:relative;min-width:0;display:flex;flex-direction:column;overflow:hidden;background:#fff}
+.rw__head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:42px 56px 0;position:relative;z-index:3}
+.rw__title{font-size:46px;line-height:1;letter-spacing:-.04em;font-weight:400;margin:0 0 12px}.rw__sub{font-size:12px;line-height:1.55;color:var(--rw-muted);margin:0}.rw__count,.rw__look-index{font-size:10px;font-variant-numeric:tabular-nums;color:#666}
+.rw__stage{position:relative;flex:1;min-height:470px;overflow:hidden;touch-action:pan-y;outline:none;perspective:1200px;cursor:grab}.rw__stage:focus-visible{box-shadow:inset 0 0 0 2px #0e0e0e}.rw__orbit{position:absolute;inset:0;transform-style:preserve-3d;display:flex;align-items:flex-end;justify-content:center}
+.rw__model{position:absolute;bottom:0;left:50%;width:min(37vw,420px);height:88%;padding:0;border:0;background:transparent;cursor:pointer;transform-origin:50% 100%;transition:transform .9s cubic-bezier(.16,1,.3,1),opacity .9s,filter .9s;opacity:.13;filter:blur(4px);pointer-events:none}.rw__model img{height:100%;width:100%;object-fit:contain;object-position:center;display:block;user-select:none;pointer-events:none;background:#fff;padding:22px}.rw__model.is-active{opacity:1;filter:none;pointer-events:auto;z-index:5}.rw__model.is-near{opacity:.43;filter:blur(1.5px);pointer-events:auto}.rw__stage-bottom{position:absolute;left:56px;right:56px;bottom:22px;display:flex;justify-content:space-between;align-items:center;z-index:8;font-size:12px}.rw__stage-bottom button{border:0;border-bottom:1px solid #151413;background:transparent;padding:7px 0;cursor:pointer;font-size:11px}.rw__stage-bottom button span{margin-left:14px}.rw__arrow{position:absolute;top:48%;z-index:10;width:42px;height:42px;border:1px solid #d8d8d8;border-radius:50%;background:#fff;cursor:pointer;font-size:19px;transition:.2s}.rw__arrow:hover{background:#151413;color:white}.rw__prev{left:24px}.rw__next{right:24px}.rw__cursor{display:none}.rw__controls{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 56px;border-top:1px solid #eee}.rw__progress{display:flex;align-items:center;gap:22px;flex:1}.rw__progress button{border:0;background:transparent;color:#aaa;padding:8px 0;font-size:10px;cursor:pointer;position:relative}.rw__progress button.active{color:#151413}.rw__progress button.active:after{content:"";position:absolute;bottom:0;left:0;right:0;height:2px;background:#151413}.rw__pause{border:0;background:none;font-size:15px;cursor:pointer;padding:8px}
+.rw__panel{position:relative;border-left:1px solid var(--rw-line);background:#fff;min-width:0}.rw__panel-inner{position:sticky;top:0;height:min(780px,calc(100svh - 88px));min-height:580px;padding:34px 28px 24px;display:flex;flex-direction:column}.rw__panel-top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e5e5e5;padding-bottom:20px}.rw__eyebrow{font-size:9px;letter-spacing:1.5px;color:#777}.rw__panel-top h2{font-size:18px;font-weight:500;margin:8px 0 0}.rw__products{overflow:auto;flex:1;min-height:0}.rw__product{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid #eee}.rw__product img{width:76px;height:88px;object-fit:contain;background:#fafafa}.rw__product-name{font-size:12px;font-weight:500;margin:3px 0 5px}.rw__product-price{font-size:11px;color:#666}.rw__product-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}.rw__product select{max-width:110px;height:30px;border:1px solid #d7d7d7;background:#fff;padding:0 7px;font-size:10px}.rw__product-add{border:0;background:transparent;font-size:20px;cursor:pointer;padding:2px 8px}.rw__bundle{border-top:1px solid #d9d9d9;padding-top:17px;margin-top:12px}.rw__bundle>div{display:flex;justify-content:space-between;align-items:center;font-size:12px;margin-bottom:15px}.rw__bundle strong{font-size:16px;font-weight:500}.rw__bundle>button{width:100%;height:48px;background:#151413;color:white;border:0;border-radius:0;font-size:11px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0 17px}.rw__bundle>button:hover{background:#333}.rw__bundle small{display:block;color:#777;font-size:9px;margin-top:9px}.rw__loading{font-size:12px;color:#777;padding:20px 0}
+.rw__dialog{border:0;padding:0;width:min(900px,92vw);max-width:none;max-height:88vh;background:white;color:#151413}.rw__dialog::backdrop{background:rgba(0,0,0,.55)}.rw__dialog-close{position:absolute;right:15px;top:10px;border:0;background:white;font-size:28px;cursor:pointer;z-index:2}.rw__dialog-content{display:grid;grid-template-columns:1fr 1fr;min-height:500px}.rw__dialog-content>img{width:100%;height:100%;max-height:650px;object-fit:contain;background:#fafafa}.rw__dialog-content>div{padding:70px 36px 30px}.rw__dialog-content h2{font-size:32px;font-weight:400;margin:12px 0}.rw__dialog-content p{font-size:12px;color:#666;line-height:1.7}.rw__dialog-product{display:flex;justify-content:space-between;border-bottom:1px solid #eee;padding:12px 0;font-size:12px}
+@media(max-width:1099px){.rw__grid{grid-template-columns:1fr;min-height:0}.rw__left{min-height:720px}.rw__panel{border-left:0;border-top:1px solid var(--rw-line)}.rw__panel-inner{position:relative;height:auto;min-height:0;max-height:none;padding:28px 24px}.rw__products{overflow:visible}.rw__model{width:min(55vw,390px);height:82%}.rw__head{padding:32px 28px 0}.rw__controls{padding:0 28px}.rw__stage-bottom{left:28px;right:28px}.rw__title{font-size:38px}}
+@media(max-width:600px){.rw__left{min-height:650px}.rw__head{padding:26px 20px 0}.rw__title{font-size:34px}.rw__sub{max-width:240px}.rw__stage{min-height:470px}.rw__model{width:78vw;height:80%}.rw__prev{left:10px}.rw__next{right:10px}.rw__stage-bottom{left:20px;right:20px;bottom:15px}.rw__controls{height:54px;padding:0 20px}.rw__progress{gap:17px}.rw__panel-inner{padding:25px 20px}.rw__product{grid-template-columns:66px 1fr}.rw__product img{width:66px;height:78px}.rw__dialog-content{grid-template-columns:1fr}.rw__dialog-content>img{height:260px}.rw__dialog-content>div{padding:25px}.rw__dialog-content h2{font-size:26px}}
+
+
+/* RUNWAY + EDITORIAL PORTFOLIO LAYERS */
+:root{--atelier-ink:#0c0c0c;--atelier-paper:#d7e2ea;--atelier-muted:#8d969e;--atelier-accent:#b600a8}
+#atelierExperience{background:var(--atelier-ink);color:var(--atelier-paper);font-family:'Kanit',Arial,sans-serif;overflow:clip}
+#atelierExperience *{box-sizing:border-box}
+.at-marquee{padding:88px 0 72px;overflow:hidden;background:#0c0c0c}
+.at-marquee-row{display:flex;gap:14px;width:max-content;will-change:transform;margin:0 0 14px}
+.at-marquee-row:last-child{margin-bottom:0;transform:translateX(-18%)}
+.at-marquee-card{width:clamp(220px,31vw,420px);height:clamp(145px,20vw,270px);border-radius:20px;overflow:hidden;background:#17191b;flex:none;border:1px solid #ffffff18}
+.at-marquee-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.at-marquee-card:hover img{transform:scale(1.06)}
+.at-about{min-height:90vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:130px 24px 150px;isolation:isolate}
+.at-about:before,.at-about:after{content:'';position:absolute;border:1px solid #d7e2ea18;border-radius:50%;z-index:-1;pointer-events:none}
+.at-about:before{width:min(70vw,760px);aspect-ratio:1;left:-25%;top:5%}.at-about:after{width:min(58vw,620px);aspect-ratio:1;right:-20%;bottom:-12%}
+.at-kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#9daab3;display:flex;align-items:center;justify-content:center;gap:12px}
+.at-kicker:before,.at-kicker:after{content:'';width:34px;height:1px;background:#73808a}
+.at-gradient{background:linear-gradient(180deg,#646973 0%,#bbccd7 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.at-about h2,.at-projects h2{font-size:clamp(58px,12vw,156px);line-height:.9;letter-spacing:-.065em;font-weight:900;text-transform:uppercase;margin:28px 0 34px}
+.at-about-copy{font-size:clamp(17px,2vw,23px);font-weight:300;line-height:1.75;max-width:690px;margin:0 auto;color:#d7e2ea;opacity:.86}
+.at-about-meta{display:flex;justify-content:center;gap:clamp(24px,6vw,90px);margin-top:64px;flex-wrap:wrap}
+.at-meta-item{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#9daab3}.at-meta-item strong{display:block;font-size:clamp(22px,3vw,34px);letter-spacing:0;color:#fff;font-weight:500;margin-bottom:5px}
+.at-services{background:#f4f3ef;color:#0c0c0c;border-radius:48px 48px 0 0;padding:100px clamp(22px,6vw,90px) 120px}
+.at-section-top{max-width:1200px;margin:0 auto 58px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.at-section-top h2{font-size:clamp(52px,10vw,126px);line-height:.88;letter-spacing:-.06em;text-transform:uppercase;margin:0;font-weight:900}
+.at-section-top p{max-width:250px;font-size:14px;line-height:1.65;color:#5e5e5a;margin:0 0 5px}
+.at-service-list{max-width:1200px;margin:auto;border-top:1px solid #0c0c0c28}
+.at-service{display:grid;grid-template-columns:clamp(90px,16vw,190px) minmax(0,1fr) 42px;gap:20px;align-items:center;padding:27px 0;border-bottom:1px solid #0c0c0c28;transition:padding .3s ease}
+.at-service:hover{padding-left:12px;padding-right:12px}
+.at-service-num{font-size:clamp(44px,8vw,100px);font-weight:900;line-height:1;letter-spacing:-.06em}
+.at-service h3{font-size:clamp(19px,2.5vw,32px);font-weight:500;text-transform:uppercase;margin:0 0 7px;letter-spacing:-.02em}
+.at-service p{font-size:clamp(13px,1.3vw,16px);line-height:1.65;max-width:680px;color:#686862;margin:0;font-weight:300}
+.at-service-arrow{font-size:25px;justify-self:end;transition:transform .25s}.at-service:hover .at-service-arrow{transform:translate(4px,-4px)}
+.at-projects{background:#0c0c0c;padding:105px clamp(20px,5vw,72px) 120px;margin-top:-28px;position:relative;border-radius:48px 48px 0 0;z-index:2}
+.at-projects-head{max-width:1320px;margin:0 auto 54px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.at-projects h2{margin:0}.at-projects-note{max-width:220px;color:#9daab3;font-size:13px;line-height:1.6}
+.at-project-grid{max-width:1320px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.at-project-card{min-width:0;border:1px solid #d7e2ea45;border-radius:28px;padding:12px;background:#111315;overflow:hidden;transition:transform .45s,border-color .3s}
+.at-project-card:hover{transform:translateY(-9px);border-color:#d7e2ea}
+.at-project-image{height:clamp(250px,34vw,440px);border-radius:20px;overflow:hidden;background:#202326;position:relative}
+.at-project-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.at-project-card:hover .at-project-image img{transform:scale(1.055)}
+.at-project-index{position:absolute;top:14px;left:14px;border:1px solid #ffffff65;border-radius:99px;padding:7px 11px;font-size:10px;letter-spacing:.12em;background:#0c0c0c88;backdrop-filter:blur(8px)}
+.at-project-info{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;padding:20px 5px 10px}
+.at-project-info small{font-size:10px;color:#9daab3;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:7px}
+.at-project-info h3{font-size:clamp(18px,2vw,26px);font-weight:500;margin:0;line-height:1.15}
+.at-project-info a{width:38px;height:38px;border:1px solid #d7e2ea55;border-radius:50%;display:grid;place-items:center;color:#d7e2ea;text-decoration:none;flex:none;font-size:18px;transition:.25s}
+.at-project-info a:hover{background:#d7e2ea;color:#0c0c0c}
+.at-project-empty{grid-column:1/-1;border:1px solid #ffffff30;border-radius:24px;padding:40px;text-align:center;color:#aeb8bf}
+.at-contact-strip{background:#0c0c0c;color:#d7e2ea;padding:0 clamp(20px,5vw,72px) 90px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.at-contact-strip p{font-size:clamp(22px,4vw,48px);line-height:1.1;letter-spacing:-.04em;margin:0;max-width:700px}
+.at-contact-strip a{border:1px solid #d7e2ea;border-radius:99px;padding:15px 25px;color:#d7e2ea;text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:11px;transition:.25s;white-space:nowrap}
+.at-contact-strip a:hover{background:#d7e2ea;color:#0c0c0c}
+@media(max-width:760px){.at-marquee{padding:58px 0}.at-about{min-height:72vh;padding:95px 22px 110px}.at-about-meta{margin-top:42px;gap:24px}.at-services{border-radius:30px 30px 0 0;padding-top:76px;padding-bottom:82px}.at-section-top{display:block;margin-bottom:38px}.at-section-top p{margin-top:20px}.at-service{grid-template-columns:65px minmax(0,1fr) 22px;gap:12px;padding:22px 0}.at-projects{border-radius:30px 30px 0 0;padding-top:78px;padding-bottom:80px}.at-projects-head{display:block;margin-bottom:34px}.at-projects-note{margin-top:18px}.at-project-grid{grid-template-columns:1fr;gap:15px}.at-project-image{height:clamp(300px,100vw,520px)}.at-contact-strip{padding-bottom:65px}}
+@media(prefers-reduced-motion:reduce){.at-marquee-row,.at-project-card,.at-project-image img,.at-service{transition:none!important}}
+
 </style>
 </head>
 <body class="overflow-hidden theme-gold">
@@ -1216,22 +1284,6 @@ body.theme-crimson .cat-pill.active{background:#8f1d24;border-color:#8f1d24}
   <div class="splash-dot"></div>
 </div>
 
-<!-- UNIVERSE -->
-<section class="universe" id="universe">
-  <div class="universe-stage" id="universeStage">
-    <canvas id="universeCanvas"></canvas>
-  </div>
-  <div class="universe-head">
-    <div class="universe-eyebrow">The Atelier Universe</div>
-    <h2 class="universe-title">A world built <em>around you</em>.</h2>
-    <p class="universe-desc">Move your cursor. Watch the orbit follow.</p>
-  </div>
-  <div class="universe-hint">
-    <i class="fa-solid fa-arrow-pointer"></i>
-    <span>Move your cursor</span>
-  </div>
-</section>
-
 <!-- MARQUEE -->
 <div class="marquee">
   <div class="marquee-track">
@@ -1243,10 +1295,10 @@ body.theme-crimson .cat-pill.active{background:#8f1d24;border-color:#8f1d24}
 <header class="site-header" id="siteHeader">
   <a href="#" class="brand" id="dynamicStoreTitle">Atelier</a>
   <nav class="nav" aria-label="Main navigation">
-    <a href="#hero">Home</a>
+    <a href="#aboutBrand">About</a>
+    <a href="#storeExperience">Experience</a>
+    <a href="#featuredEdit">Projects</a>
     <a href="#products">Shop</a>
-    <a href="#editorial">Collection</a>
-    <a href="#universe">Universe</a>
   </nav>
   <div class="header-right">
     <a id="headerInstagramBtn" href="#" target="_blank" class="icon-btn hide-mobile" aria-label="Instagram" style="display:none"><i class="fa-brands fa-instagram"></i></a>
@@ -1259,13 +1311,68 @@ body.theme-crimson .cat-pill.active{background:#8f1d24;border-color:#8f1d24}
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="hero-slides" id="heroSlides"></div>
-  <div class="hero-index" id="heroIndex"><b>01</b> / 03</div>
-  <div class="hero-dots" id="heroDots"></div>
-  <div class="hero-scroll">Scroll <span class="hero-scroll-line"></span></div>
-</section>
+<!-- TRY THE LOOK / RUNWAY -->
+<runway-section id="runwayExperience" class="rw">
+  <div class="rw__grid">
+    <section class="rw__left">
+      <div class="rw__head">
+        <div class="rw__intro"><h1 class="rw__title">Try the Look.</h1><p class="rw__sub">Six looks, styled head to toe. Explore the collection and choose your pieces.</p></div>
+        <span class="rw__count" id="rwCount" aria-live="polite">01 / 06</span>
+      </div>
+      <div class="rw__stage" id="rwStage" tabindex="0" role="region" aria-label="Runway carousel. Use arrow keys to change look">
+        <div class="rw__orbit" id="rwOrbit">
+          <button class="rw__model is-active" data-look="0" aria-label="Product 1"><img src="" alt="Product image 1" loading="lazy"></button>
+          <button class="rw__model" data-look="1" aria-label="Product 2"><img src="" alt="Product image 2" loading="lazy"></button>
+          <button class="rw__model" data-look="2" aria-label="Product 3"><img src="" alt="Product image 3" loading="lazy"></button>
+          <button class="rw__model" data-look="3" aria-label="Product 4"><img src="" alt="Product image 4" loading="lazy"></button>
+          <button class="rw__model" data-look="4" aria-label="Product 5"><img src="" alt="Product image 5" loading="lazy"></button>
+          <button class="rw__model" data-look="5" aria-label="Product 6"><img src="" alt="Product image 6" loading="lazy"></button>
+        </div>
+        <div class="rw__stage-bottom"><span id="rwLookName">The City Edit</span><button type="button" id="rwViewLook">View look <span>↗</span></button></div>
+        <button class="rw__arrow rw__prev" id="rwPrev" aria-label="Previous look">←</button><button class="rw__arrow rw__next" id="rwNext" aria-label="Next look">→</button>
+        <div class="rw__cursor" id="rwCursor">Drag / View</div>
+      </div>
+      <div class="rw__controls"><div class="rw__progress" id="rwProgress"><button class="active" data-step="0">01</button><button data-step="1">02</button><button data-step="2">03</button><button data-step="3">04</button><button data-step="4">05</button><button data-step="5">06</button></div><button class="rw__pause" id="rwPause" aria-label="Pause autoplay">Ⅱ</button></div>
+    </section>
+    <aside class="rw__panel"><div class="rw__panel-inner"><div class="rw__panel-top"><div><span class="rw__eyebrow">CURATED OUTFIT</span><h2>In this look</h2></div><span class="rw__look-index" id="rwPanelIndex">01 / 06</span></div><div class="rw__products" id="rwProducts"><p class="rw__loading">Loading the collection…</p></div><div class="rw__bundle"><div><span>Complete the look</span><strong id="rwBundlePrice">0.00 EGP</strong></div><button type="button" id="rwAddLook">Add full look to bag <span>＋</span></button><small>Choose available sizes before adding the full look.</small></div></div></aside>
+  </div>
+  <dialog class="rw__dialog" id="rwDialog"><button class="rw__dialog-close" id="rwDialogClose" aria-label="Close">×</button><div class="rw__dialog-content"><img id="rwDialogImage" src="" alt="Selected product"><div><span class="rw__eyebrow">THE RUNWAY EDIT</span><h2 id="rwDialogTitle">The City Edit</h2><p>Explore each piece from this look and add your favourites to the styling bag.</p><div id="rwDialogProducts"></div></div></div></dialog>
+</runway-section>
+
+<!-- STORE STORY / PORTFOLIO-INSPIRED EXPERIENCE -->
+<div id="atelierExperience">
+  <section class="at-marquee" aria-label="Featured pieces">
+    <div class="at-marquee-row" id="atMarqueeOne"></div>
+    <div class="at-marquee-row" id="atMarqueeTwo"></div>
+  </section>
+  <section class="at-about" id="aboutBrand">
+    <div>
+      <div class="at-kicker">A considered wardrobe</div>
+      <h2 class="at-gradient">Wear your<br>own story.</h2>
+      <p class="at-about-copy">We believe great style is built from the details. Explore thoughtfully selected pieces, find the fit that feels right, and make every look your own — with a smooth shopping experience from first glance to your doorstep.</p>
+      <div class="at-about-meta">
+        <div class="at-meta-item"><strong>01</strong>Curated pieces</div>
+        <div class="at-meta-item"><strong>02</strong>Easy ordering</div>
+        <div class="at-meta-item"><strong>03</strong>Made to wear</div>
+      </div>
+    </div>
+  </section>
+  <section class="at-services" id="storeExperience">
+    <div class="at-section-top"><h2>The<br>Experience</h2><p>Everything you need to discover your next favourite piece, without the noise.</p></div>
+    <div class="at-service-list">
+      <article class="at-service"><div class="at-service-num">01</div><div><h3>Curated Selection</h3><p>A focused collection of pieces chosen to make building your everyday style easier.</p></div><span class="at-service-arrow">↗</span></article>
+      <article class="at-service"><div class="at-service-num">02</div><div><h3>Details That Matter</h3><p>Clear product photos, useful details, and available sizes help you choose with confidence.</p></div><span class="at-service-arrow">↗</span></article>
+      <article class="at-service"><div class="at-service-num">03</div><div><h3>Simple Checkout</h3><p>Add your favourites to the bag and complete your order in a few straightforward steps.</p></div><span class="at-service-arrow">↗</span></article>
+      <article class="at-service"><div class="at-service-num">04</div><div><h3>Delivery To You</h3><p>Choose your governorate and see the shipping details before confirming your order.</p></div><span class="at-service-arrow">↗</span></article>
+      <article class="at-service"><div class="at-service-num">05</div><div><h3>Direct Support</h3><p>Need help choosing or placing an order? Reach out to the store for direct assistance.</p></div><span class="at-service-arrow">↗</span></article>
+    </div>
+  </section>
+  <section class="at-projects" id="featuredEdit">
+    <div class="at-projects-head"><h2 class="at-gradient">Featured<br>Pieces.</h2><p class="at-projects-note">A closer look at selected pieces from the current collection.</p></div>
+    <div class="at-project-grid" id="atProjectGrid"><div class="at-project-empty">Loading featured pieces…</div></div>
+  </section>
+  <section class="at-contact-strip"><p>Found something that feels like you?</p><a href="#products">Explore the collection ↗</a></section>
+</div>
 
 <!-- MANIFESTO -->
 <section class="manifesto">
@@ -1353,8 +1460,7 @@ body.theme-crimson .cat-pill.active{background:#8f1d24;border-color:#8f1d24}
       <h4>Shop</h4>
       <a href="#products">All Products</a>
       <a href="#editorial">Collection</a>
-      <a href="#universe">Universe</a>
-    </div>
+      </div>
     <div class="footer-col">
       <h4>Support</h4>
       <a href="#">Shipping Info</a>
@@ -1555,6 +1661,8 @@ async function initStore(){
 
   productsData = data;
   applyFilters();
+  buildAtelierExperience();
+  renderRunwayProducts();
   setupHero();
   buildGallery();
 }
@@ -2690,6 +2798,81 @@ function applyThemeToCanvas(themeName){
     setTimeout(() => setup(), 100);
   });
 })();
+
+
+
+/* ------------ PORTFOLIO-INSPIRED STORE SECTIONS ------------ */
+function atelierSafe(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function buildAtelierExperience(){
+  const items=(productsData||[]).filter(p=>getProductImages(p)[0]);
+  const rowOne=document.getElementById('atMarqueeOne'),rowTwo=document.getElementById('atMarqueeTwo'),grid=document.getElementById('atProjectGrid');
+  if(!rowOne||!rowTwo||!grid)return;
+  const makeTile=(p)=>`<div class="at-marquee-card"><img src="${atelierSafe(getProductImages(p)[0])}" alt="${atelierSafe(getProductName(p))}" loading="lazy"></div>`;
+  const first=items.slice(0,Math.max(1,Math.ceil(items.length/2))),second=items.slice(Math.ceil(items.length/2));
+  const fallback=first.length?first:items;
+  rowOne.innerHTML=(fallback.length?fallback.concat(fallback,fallback):[]).map(makeTile).join('');
+  const secondSet=second.length?second:fallback;
+  rowTwo.innerHTML=(secondSet.length?secondSet.concat(secondSet,secondSet):[]).map(makeTile).join('');
+  if(!items.length){grid.innerHTML='<div class="at-project-empty">New pieces are on their way. Check back soon.</div>';return;}
+  grid.innerHTML=items.slice(0,3).map((p,i)=>{
+    const image=getProductImages(p)[0],name=getProductName(p),category=p.category||'The Collection';
+    return `<article class="at-project-card"><div class="at-project-image"><img src="${atelierSafe(image)}" alt="${atelierSafe(name)}" loading="lazy"><span class="at-project-index">0${i+1} / 03</span></div><div class="at-project-info"><div><small>${atelierSafe(category)}</small><h3>${atelierSafe(name)}</h3></div><a href="#products" aria-label="Explore ${atelierSafe(name)}">↗</a></div></article>`;
+  }).join('');
+  initAtelierMarqueeMotion();
+}
+function initAtelierMarqueeMotion(){
+  const root=document.getElementById('atelierExperience');if(!root||root.dataset.marqueeMotion==='1')return;root.dataset.marqueeMotion='1';
+  const rows=[document.getElementById('atMarqueeOne'),document.getElementById('atMarqueeTwo')];let ticking=false;
+  const update=()=>{const rect=root.getBoundingClientRect(),progress=Math.max(-500,Math.min(1600,window.innerHeight-rect.top));rows[0].style.transform=`translate3d(${-progress*.22}px,0,0)`;rows[1].style.transform=`translate3d(${progress*.18-120}px,0,0)`;ticking=false;};
+  window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});update();
+}
+
+/* ------------ RUNWAY SECTION ------------ */
+class RunwaySection extends HTMLElement {
+  connectedCallback(){ if(this.dataset.ready) return; this.dataset.ready='1'; initRunwayExperience(); }
+}
+if (!customElements.get('runway-section')) customElements.define('runway-section',RunwaySection);
+let rwActive=0, rwTimer=null, rwPaused=false, rwProducts=[];
+const rwModelNames=['Product 01','Product 02','Product 03','Product 04','Product 05','Product 06'];
+function initRunwayExperience(){
+  const stage=document.getElementById('rwStage'); if(!stage) return;
+  document.querySelectorAll('.rw__model').forEach((el,i)=>el.addEventListener('click',()=>setRunwayLook(i)));
+  document.getElementById('rwPrev').addEventListener('click',()=>setRunwayLook((rwActive+5)%6));
+  document.getElementById('rwNext').addEventListener('click',()=>setRunwayLook((rwActive+1)%6));
+  document.querySelectorAll('#rwProgress button').forEach(b=>b.addEventListener('click',()=>setRunwayLook(Number(b.dataset.step))));
+  document.getElementById('rwPause').addEventListener('click',toggleRunwayPause);
+  document.getElementById('rwViewLook').addEventListener('click',openRunwayDialog);
+  document.getElementById('rwDialogClose').addEventListener('click',()=>document.getElementById('rwDialog').close());
+  document.getElementById('rwAddLook').addEventListener('click',addRunwayFullLook);
+  stage.addEventListener('keydown',e=>{if(e.key==='ArrowRight')setRunwayLook((rwActive+1)%6);if(e.key==='ArrowLeft')setRunwayLook((rwActive+5)%6)});
+  let sx=0;stage.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});stage.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>45)setRunwayLook((rwActive+(dx<0?1:5))%6)},{passive:true});
+  setRunwayLook(0); startRunwayTimer(); renderRunwayProducts();
+}
+function setRunwayLook(i){rwActive=(i+6)%6;document.querySelectorAll('.rw__model').forEach((el,n)=>{let d=(n-rwActive+6)%6; if(d>3)d-=6;el.classList.toggle('is-active',n===rwActive);el.classList.toggle('is-near',Math.abs(d)===1);let angle=d*42;let scale=n===rwActive?1:.72;let x=d*25;el.style.transform=`translateX(calc(-50% + ${x}%)) translateZ(${n===rwActive?90:-Math.abs(d)*80}px) rotateY(${angle}deg) scale(${scale})`;el.style.zIndex=String(10-Math.abs(d));});const slideCount=Math.min(6,(productsData||[]).filter(p=>getProductImages(p)[0]).length);document.getElementById('rwCount').textContent=`${String(Math.min(rwActive+1,slideCount||1)).padStart(2,'0')} / ${String(slideCount||0).padStart(2,'0')}`;document.getElementById('rwPanelIndex').textContent=`0${rwActive+1} / 06`;document.getElementById('rwLookName').textContent=rwModelNames[rwActive];document.querySelectorAll('#rwProgress button').forEach((b,n)=>b.classList.toggle('active',n===rwActive));renderRunwayProducts();}
+function startRunwayTimer(){clearInterval(rwTimer);if(!rwPaused)rwTimer=setInterval(()=>setRunwayLook((rwActive+1)%6),5000)}
+function toggleRunwayPause(){rwPaused=!rwPaused;document.getElementById('rwPause').textContent=rwPaused?'▶':'Ⅱ';document.getElementById('rwPause').setAttribute('aria-label',rwPaused?'Resume autoplay':'Pause autoplay');startRunwayTimer()}
+function syncRunwayProductSlides(){
+  const slides=[...document.querySelectorAll('.rw__model')];
+  const available=(productsData||[]).filter(p=>getProductImages(p)[0]);
+  slides.forEach((slide,i)=>{
+    const product=available.length ? available[i % available.length] : null;
+    const img=slide.querySelector('img');
+    if(!product){slide.style.display='none';return;}
+    slide.style.display='block';
+    img.src=getProductImages(product)[0];
+    img.alt=getProductName(product);
+    slide.setAttribute('aria-label',getProductName(product));
+  });
+  const count=Math.min(6,available.length);
+  document.getElementById('rwCount').textContent=`01 / ${String(count||0).padStart(2,'0')}`;
+}
+function runwaySizeOptions(product){let sizes=String(product.sizes||'').split(',').map(x=>x.trim()).filter(Boolean);if(!sizes.length)return '<option value="">One size</option>';return '<option value="">Select size</option>'+sizes.map((s,i)=>{let [name,stock]=s.split(':');return `<option value="${i}" ${Number(stock||0)<=0?'disabled':''}>${name}${Number(stock||0)<=0?' — Sold out':''}</option>`}).join('')}
+function renderRunwayProducts(){const box=document.getElementById('rwProducts');if(!box)return;syncRunwayProductSlides();rwProducts=(productsData||[]).slice(rwActive, rwActive+4);if(rwProducts.length<4)rwProducts=rwProducts.concat((productsData||[]).slice(0,4-rwProducts.length));rwProducts=rwProducts.slice(0,4);if(!rwProducts.length){box.innerHTML='<p class="rw__loading">No products available yet.</p>';document.getElementById('rwBundlePrice').textContent='0.00 EGP';return;}let total=0;box.innerHTML=rwProducts.map((p,i)=>{let name=getProductName(p),price=Number(p.sell_price??p.price??0),img=getProductImages(p)[0]||'';total+=price;return `<article class="rw__product"><img src="${img}" alt="" loading="lazy"><div><div class="rw__product-name">${escapeRunwayText(name)}</div><div class="rw__product-meta"><span class="rw__product-price">${price.toFixed(2)} EGP</span><button class="rw__product-add" type="button" data-rw-add="${i}" aria-label="Add ${escapeRunwayText(name)}">＋</button></div><div class="rw__product-meta"><select data-rw-size="${i}" aria-label="Choose size for ${escapeRunwayText(name)}">${runwaySizeOptions(p)}</select></div></div></article>`}).join('');document.getElementById('rwBundlePrice').textContent=total.toFixed(2)+' EGP';box.querySelectorAll('[data-rw-add]').forEach(b=>b.addEventListener('click',()=>addRunwayProduct(Number(b.dataset.rwAdd))));}
+function escapeRunwayText(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function selectRunwaySize(p,select){let sizes=String(p.sizes||'').split(',').map(x=>x.trim()).filter(Boolean);if(!sizes.length)return true;if(select.value===''){showToast('Please select a size first');return false;}let index=Number(select.value);let chip=document.getElementById(`chip_${p.id}_${index}`);if(!chip){let parts=sizes[index].split(':');let stock=Number(parts[1]||0);if(stock<=0){showToast('Sold out');return false;}let wrap=document.createElement('div');wrap.hidden=true;wrap.innerHTML=`<button id="chip_${p.id}_${index}" class="size-btn selected"></button><div id="qty_wrap_${p.id}_${index}"><input id="qty_${p.id}_${index}" value="1" type="number" min="1" max="${stock}"></div>`;document.body.appendChild(wrap);}else{document.querySelectorAll(`[id^="chip_${p.id}_"]`).forEach(c=>c.classList.remove('selected'));chip.classList.add('selected');}return true;}
+function addRunwayProduct(i){let p=rwProducts[i];if(!p)return;let sel=document.querySelector(`[data-rw-size="${i}"]`);if(!selectRunwaySize(p,sel))return;addToCart(p.id)}
+function addRunwayFullLook(){let missing=[];rwProducts.forEach((p,i)=>{if(String(p.sizes||'').trim()){let sel=document.querySelector(`[data-rw-size="${i}"]`);if(!sel||sel.value==='')missing.push(getProductName(p));}});if(missing.length){showToast('Pick a size for: '+missing.join(', '));return;}rwProducts.forEach((p,i)=>{let sel=document.querySelector(`[data-rw-size="${i}"]`);if(sel)selectRunwaySize(p,sel);addToCart(p.id)});toggleCart();}
+function openRunwayDialog(){let p=rwProducts;const activeProduct=(productsData||[]).filter(x=>getProductImages(x)[0])[rwActive];document.getElementById('rwDialogImage').src=activeProduct?getProductImages(activeProduct)[0]:'';document.getElementById('rwDialogTitle').textContent=activeProduct?getProductName(activeProduct):'Product';document.getElementById('rwDialogProducts').innerHTML=p.map((x,i)=>`<div class="rw__dialog-product"><span>${i+1}. ${escapeRunwayText(getProductName(x))}</span><strong>${Number(x.sell_price??x.price??0).toFixed(2)} EGP</strong></div>`).join('');document.getElementById('rwDialog').showModal();}
 
 /* ------------ BOOT ------------ */
 document.getElementById('footerYear').textContent = new Date().getFullYear();
